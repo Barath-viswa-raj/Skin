@@ -424,8 +424,8 @@ mp_face_mesh = mp.solutions.face_mesh
 face_mesh = mp_face_mesh.FaceMesh()
 mp_drawing = mp.solutions.drawing_utils
 
-# Load Model
-MODEL_PATH = 'more_data(3).h5'
+
+MODEL_PATH = 'skin_data.h5'
 try:
     new_model = load_model(MODEL_PATH)
     model_loaded = True
