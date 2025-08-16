@@ -431,7 +431,7 @@ try:
     model_loaded = True
 except:
     model_loaded = False
-    st.error("⚠️ Model not found. Some features may not work.")
+    st.error(" Model not found. Some features may not work.")
 
 @st.cache_data
 def compute_lbp_texture(image):
