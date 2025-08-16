@@ -1,7 +1,7 @@
+streamlit==1.27.2
+opencv-python-headless==4.8.1.78
 mediapipe==0.10.7
 scikit-image==0.22.0
-opencv-python-headless==4.8.1.78
-streamlit==1.27.2
 deepface==0.0.79
 tensorflow==2.12.0
 pillow
